@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나만의 채팅방 만들기</title>
+    <link href="5-채팅방말풍선만들기.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <main class="chat-screen">
+            <section class="chat-screen_bar">
+                <div class="user">
+                    <div class="user_column">
+                        <div class="user_pic" aria-label="유저 프로필 사진"></div>
+                    </div>
+                    
+                    <div class="user_column">
+                        <p class="user_nick">모 카</p>
+                        <p class="user_count">2</p>
+                    </div>
+                </div>
+            </section>
+            <ul class="chat-screen__texts">
+                <li class="text">엄마 보고싶어 언제와? </li>
+                <li class="text">엄마 금방 갈게 사랑해</li>
+            </ul>
+        </main>
+
+        <form class="chat-form">
+            <section class="chat-form_field">
+                <textarea class="chat-form_msg" placeholder="메시지를 입력하세요."></textarea>
+                <input type="submit" value="전송" class="chat-form_bt">
+            </section>        
+        </form>
+    </div>
+</body>
+</html>

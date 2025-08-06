@@ -1,0 +1,61 @@
+*{
+    text-align: left;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+html{
+    background-color: #ffffff;
+    font-family: 'Arial', sans-serif;
+}
+body{
+    width: 500px;
+    margin: auto;
+    background-color: #ffffff;
+    
+    border-width: 1px;
+    border-style: solid;
+    border-color: #c7c7c7;
+
+    padding: 20px;
+    border-radius: 10px;
+}
+input{
+    width: 100%;
+    padding: 15px;
+    margin: 5px 0;
+    border: 1px solid #c7c7c7;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+.birth-container {
+    display: flex;
+    gap: 5px;
+    margin-top: 5px;
+}
+
+.birth-container input {
+    width: 70px ;
+    padding: 8px;
+    font-size: 14px;
+}
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;  
+  margin-top: 1px;
+  margin-bottom: 2px;
+}
+.checkbox-label input[type="checkbox"]{
+    width: 16px;
+
+}
+button{
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+}

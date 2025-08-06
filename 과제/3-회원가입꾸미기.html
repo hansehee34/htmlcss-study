@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>회원 가입</title>
+    <link rel="stylesheet" href="3-회원가입꾸미기.css">
+</head>
+<body>
+    <h1> 계정을 생성합니다. </h1>
+    <div class="login-link">
+        <span>이미 계정이 있으신가요?</span>
+        <a href="./로그인.html">로그인</a>
+    </div>
+
+    <br>
+    <form>
+        <fieldset>
+            <legend>회원 가입 정보 입력</legend>
+                <label for="username" class="one">아이디</label>     
+                <br>       
+                <input type="text" id="username" name="username" placeholder="아이디를 입력하세요." required>
+                <br>
+                <label for="password" class="one">비밀번호</label>
+                <br>
+                <input type="password" id="password" name="password" placeholder="비밀번호를 입력하세요." required>
+                <br>
+                <label for="confirm-password" class="one" >비밀번호 확인</label>
+                <br>
+                <input type="password" id="confirm-password" name="confirm-password" placeholder="비밀번호를 다시 입력하세요." required>
+                <br>
+                <label for="email" class="one">이메일</label>
+                <br>
+                <input type="email" id="email" name="email" placeholder="이메일을 입력하세요." required>
+                <br>
+                <label for="phone" class="one">전화번호</label>
+                <br>
+                <input type="tel" id="phone" name="phone" placeholder="전화번호를 입력하세요." required>
+                <br>
+                <br>
+
+                <label for="birthdate"></label>생년월일</label><br>
+                <div class="birth-container">
+                    <input type="number" name="birth-year" placeholder="년" min="1900" max="2099" required> 
+                    <input type="number" name="birth-month" placeholder="월" min="1" max="12" required> 
+                    <input type="number" name="birth-day" placeholder="일" min="1" max="31" required>
+                </div>
+                <br>
+                <label class="checkbox-label">
+                    <input type="checkbox" required name="agree"> 본인은 개인정보 수집·이용에 동의합니다.
+                </label>
+                <br>
+
+                <button type="submit">회원 가입</button>
+            
+        </fieldset>
+    </form>
+</body>
+</html>

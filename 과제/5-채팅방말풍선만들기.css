@@ -1,0 +1,159 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+.container {
+    height: 100%;
+    background-color: #ffe9ff;
+}
+
+/* 채팅 화면 */
+.chat-screen {
+    height: calc(100% - 120px);
+}
+
+.chat-screen__texts {
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+    overflow-y: auto;
+    height: 100%;
+}
+
+/* 유저 정보 */
+.user {
+    display: flex;
+    align-items: center;
+    background-color: hsl(264, 92%, 90%);
+    padding: 16px;
+    height: 80px;
+}
+
+.user_pic {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    background-image: url('사진/KakaoTalk_20230204_053818591.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.user_column + .user_column {
+    margin-left: 10px;
+}
+
+.user_nick, .user_count {
+    margin: 5px;
+}
+
+.user_count {
+    font-size: 12px;
+    color: gray;
+}
+
+/* 채팅 입력 */
+.chat-form {
+    height: 120px;
+    background-color: #ffffff;
+}
+
+.chat-form_field {
+    height: 120px;
+}
+
+.chat-form_msg {
+    float: left;
+    width: calc(100% - 120px);
+    height: 120px;
+    border: none;
+    resize: none;
+    font-size: 24px;
+    padding: 10px;
+}
+
+.chat-form_bt {
+    float: right;
+    width: 120px;
+    height: 120px;
+    border-radius: 10px;
+    background-color: #ffe9ff;
+    border: none;
+}
+
+.chat-form_bt:hover {
+    background-color: #fcd4fc;
+    cursor: pointer;
+}
+
+.chat-form_msg:focus {
+    outline: none;
+}
+
+.chat-form_bt:active {
+    background-color: #d4b4d4;
+}
+.chat-screen__texts {
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+    overflow-y: auto;
+    height: 100%;
+}
+
+.text {
+    display: inline-block;
+    background-color: #ffffff;
+    padding: 10px 15px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    max-width: 70%;
+    position: relative;
+    font-size: 18px;
+    line-height: 1.4;
+    clear: both;
+}
+
+/* 왼쪽 정렬: 상대 메시지 */
+.text:nth-child(odd) {
+    float: left;
+    background-color: #ffffff;
+}
+
+/* 오른쪽 정렬: 내 메시지 */
+.text:nth-child(even) {
+    float: right;
+    background-color: #d3b3f3;
+    color: #000;
+}
+
+/* 말풍선 꼬리 (좌측) */
+.text:nth-child(odd)::after {
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: -8px;
+    width: 0;
+    height: 0;
+    border-top: 8px solid transparent;
+    border-right: 8px solid #ffffff;
+    border-bottom: 8px solid transparent;
+}
+
+/* 말풍선 꼬리 (우측) */
+.text:nth-child(even)::after {
+    content: "";
+    position: absolute;
+    top: 10px;
+    right: -8px;
+    width: 0;
+    height: 0;
+    border-top: 8px solid transparent;
+    border-left: 8px solid #d3b3f3;
+    border-bottom: 8px solid transparent;
+}
+
